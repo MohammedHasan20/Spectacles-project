@@ -1,0 +1,111 @@
+.product-details-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.product-image-container {
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.product-main-image {
+  max-height: 400px;
+  width: auto;
+  object-fit: contain;
+}
+
+.product-info {
+  padding: 0 20px;
+}
+
+.brand {
+  font-size: 1.1rem;
+}
+
+.price-section {
+  display: flex;
+  align-items: center;
+  margin: 15px 0;
+}
+
+.current-price {
+  font-weight: bold;
+}
+
+.original-price {
+  margin: 0 10px;
+}
+
+.discount {
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  margin: 15px 0;
+}
+
+.stars {
+  color: #ffc107;
+  margin-right: 8px;
+}
+
+.review-count {
+  font-size: 0.9rem;
+}
+
+.product-meta div {
+  margin-bottom: 8px;
+}
+
+.description {
+  line-height: 1.6;
+  margin: 20px 0;
+}
+
+.action-buttons {
+  margin-top: 25px;
+}
+
+.action-buttons .btn {
+  padding: 10px 20px;
+  font-weight: 500;
+}
+
+/* Modal styles */
+.modal-content {
+  border-radius: 10px;
+}
+
+.modal-header {
+  border-bottom: 1px solid #dee2e6;
+}
+
+.modal-footer {
+  border-top: 1px solid #dee2e6;
+}
+
+.form-label {
+  font-weight: 500;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .product-image-container, .product-info {
+    padding: 15px;
+  }
+  
+  .action-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .action-buttons .btn {
+    width: 100%;
+  }
+}

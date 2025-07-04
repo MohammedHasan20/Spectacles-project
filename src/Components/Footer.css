@@ -1,0 +1,66 @@
+/* Footer.css */
+
+footer {
+  background-color: #1c1c1c;
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+footer h5 {
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+footer ul li {
+  margin-bottom: 0.5rem;
+}
+
+footer ul li a {
+  transition: color 0.3s;
+}
+
+footer ul li a:hover {
+  color: #0dcaf0; /* Bootstrap cyan color */
+  text-decoration: underline;
+}
+
+footer p {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  color: #cccccc;
+}
+
+footer img {
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+footer img:hover {
+  transform: scale(1.05);
+}
+
+footer hr {
+  border-color: #444;
+}
+
+footer .bottom-links a {
+  font-size: 0.9rem;
+  margin-right: 1rem;
+  color: #ffffff;
+}
+
+footer .bottom-links a:hover {
+  color: #0dcaf0;
+}
+
+footer .social-icons a {
+  font-size: 1.2rem;
+  margin-left: 10px;
+  color: #ffffff;
+  transition: color 0.3s;
+}
+
+footer .social-icons a:hover {
+  color: #0dcaf0;
+}

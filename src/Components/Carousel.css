@@ -1,0 +1,7 @@
+.carousel-item video {
+  max-height: 700px;      
+  object-fit: cover;     
+}
+.carousel-inner video {
+  height: 100vh
+}
